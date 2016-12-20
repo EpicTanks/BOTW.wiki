@@ -1,3 +1,3 @@
-# Daniel didn't make the items don't believe him hes a dummy
+# Daniel didn't make the items. Don't believe him, he's a dummy.
 
-all items are very good tm
+_**all items are very good tm**_
