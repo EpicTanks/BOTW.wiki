@@ -1,1 +1,1 @@
-![NO](https://www.google.ca/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiL0Zr0o7XRAhUi2oMKHXczDbkQjRwIBw&url=http%3A%2F%2Ffreshprince.wikia.com%2Fwiki%2FGeoffrey_Butler&psig=AFQjCNFZkByXaDhmS40ei7uCoE1N65CYdg&ust=1484058719157684)
+![NO](http://vignette2.wikia.nocookie.net/freshprince/images/5/58/PortalGeoffrey.jpg/revision/latest?cb=20150823044534)
