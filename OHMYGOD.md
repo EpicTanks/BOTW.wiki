@@ -1,1 +1,1 @@
-# HES GOD
+# HE'S GOD
